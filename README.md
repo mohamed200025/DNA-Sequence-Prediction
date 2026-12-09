@@ -1,8 +1,3 @@
-
-Mohamed Ournani <mohamedournani50@gmail.com>
-14:25 (il y a 1 minute)
-À mohamedibrahim31044376
-
 # 🧬 DNA Sequence Dataset Analysis
 
 This project analyzes a DNA sequence dataset sourced from the **NCBI Gene Database**.  
